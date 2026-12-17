@@ -1,0 +1,17 @@
+{
+  "model_id": "phys40_v2_fold0_oof",
+  "architecture": "PhysTrajTransformerV2",
+  "observation_dim": 2240,
+  "max_seq": 24,
+  "token_dim": 91,
+  "ctx_dim": 32,
+  "expected_image_shape": [
+    388,
+    388
+  ],
+  "train_oob": false,
+  "fold": 0,
+  "source_ckpt": "models/phys40_v2/fold0/model.pt",
+  "onnx_bytes": 2645194,
+  "n_params": 648725
+}

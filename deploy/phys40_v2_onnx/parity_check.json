@@ -1,0 +1,17 @@
+{
+  "bundle_dir": "deploy/phys40_v2_onnx",
+  "onnx_bytes": 2645194,
+  "n_params": 648725,
+  "max_abs_diff_pytorch_vs_onnx": {
+    "delta_best": 3.337860107421875e-06,
+    "log_std": 1.1920928955078125e-06,
+    "stop_logits": 9.5367431640625e-06,
+    "act13_logits": 1.430511474609375e-05
+  },
+  "onnx_cpu_latency_ms": 0.696,
+  "phys40_cpu_latency_ms": 26.551,
+  "total_step_cpu_latency_ms": 27.247,
+  "raw_semsim_vs_fastsim_exact_matches": "80/80",
+  "raw_semsim_80ep_success": 1.0,
+  "raw_semsim_80ep_mean_steps": 8.11
+}

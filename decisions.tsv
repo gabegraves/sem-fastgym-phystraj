@@ -1,0 +1,5 @@
+timestamp	decision	evidence and limits
+2026-12-15T19:14:22Z	Use several scales of directional gradients and Fourier power	The sharpness peak coincides with the target on 39 of 40 volumes. A single Fourier band is a poor linear predictor of stigmation. See results/physics_audit.json.
+2026-12-15T19:28:27Z	Compare descriptors against the current and best frames	Add neighborhood context and mix descriptors from training volumes. These changes were bundled, so the records cannot assign their effects individually.
+2026-12-15T19:43:46Z	Select the descriptor controller and refine stopping on Fold 0	Development included inspecting validation errors and trying a diagonal probe. Fold 0 contributed to model selection. See results/fold0_oob_ablation_summary.json.
+2026-12-15T20:24:02Z	Use in-bounds source images for training	The vision hybrid trained with synthetic margins changed substantially under clamping. This sensitivity alone cannot identify what it learned.

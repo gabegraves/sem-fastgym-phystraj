@@ -1,0 +1,3362 @@
+[
+  {
+    "volume_id": "vol_01",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 33
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 52
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 22
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 37
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0545,
+      "r2_y": 0.0536
+    }
+  },
+  {
+    "volume_id": "vol_02",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "normvar": {
+        "argmax_offset": [
+          -3,
+          -3,
+          0
+        ],
+        "argmax_l1": 6,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -1
+        ],
+        "argmax_l1": 7,
+        "center_is_local_max": true,
+        "n_local_maxima": 17
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -3
+        ],
+        "argmax_l1": 9,
+        "center_is_local_max": false,
+        "n_local_maxima": 9
+      },
+      "brenner": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -1
+        ],
+        "argmax_l1": 7,
+        "center_is_local_max": true,
+        "n_local_maxima": 14
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 25
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0456,
+      "r2_y": 0.0452
+    }
+  },
+  {
+    "volume_id": "vol_03",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 7
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 16
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -3
+        ],
+        "argmax_l1": 9,
+        "center_is_local_max": true,
+        "n_local_maxima": 17
+      },
+      "brenner": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -1
+        ],
+        "argmax_l1": 7,
+        "center_is_local_max": true,
+        "n_local_maxima": 12
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 22
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0561,
+      "r2_y": 0.0431
+    }
+  },
+  {
+    "volume_id": "vol_04",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 20
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -3
+        ],
+        "argmax_l1": 9,
+        "center_is_local_max": true,
+        "n_local_maxima": 18
+      },
+      "brenner": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -2
+        ],
+        "argmax_l1": 8,
+        "center_is_local_max": true,
+        "n_local_maxima": 13
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 23
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0439,
+      "r2_y": 0.0426
+    }
+  },
+  {
+    "volume_id": "vol_05",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 34
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 30
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 24
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 36
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0689,
+      "r2_y": 0.0622
+    }
+  },
+  {
+    "volume_id": "vol_06",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 34
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 40
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 29
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 34
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0704,
+      "r2_y": 0.0684
+    }
+  },
+  {
+    "volume_id": "vol_07",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 6
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 31
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -3,
+          -3,
+          1
+        ],
+        "argmax_l1": 7,
+        "center_is_local_max": true,
+        "n_local_maxima": 35
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 19
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 32
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0744,
+      "r2_y": 0.0726
+    }
+  },
+  {
+    "volume_id": "vol_08",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 20
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -3
+        ],
+        "argmax_l1": 9,
+        "center_is_local_max": true,
+        "n_local_maxima": 27
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 20
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 15
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0001,
+      "r2_y": 0.0006
+    }
+  },
+  {
+    "volume_id": "vol_09",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 6
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 8
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 11
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -1
+        ],
+        "argmax_l1": 7,
+        "center_is_local_max": false,
+        "n_local_maxima": 13
+      },
+      "brenner": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -2
+        ],
+        "argmax_l1": 8,
+        "center_is_local_max": true,
+        "n_local_maxima": 14
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 22
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0005,
+      "r2_y": 0.0007
+    }
+  },
+  {
+    "volume_id": "vol_10",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          1
+        ],
+        "argmax_l1": 1,
+        "center_is_local_max": false,
+        "n_local_maxima": 1
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 8
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.3577,
+      "r2_y": 0.3261
+    }
+  },
+  {
+    "volume_id": "vol_11",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 21
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 18
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 16
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 24
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0161,
+      "r2_y": 0.0111
+    }
+  },
+  {
+    "volume_id": "vol_12",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 11
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 39
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 8
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -3
+        ],
+        "argmax_l1": 9,
+        "center_is_local_max": true,
+        "n_local_maxima": 40
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -2
+        ],
+        "argmax_l1": 8,
+        "center_is_local_max": false,
+        "n_local_maxima": 33
+      },
+      "brenner": {
+        "argmax_offset": [
+          -3,
+          -3,
+          -3
+        ],
+        "argmax_l1": 9,
+        "center_is_local_max": false,
+        "n_local_maxima": 35
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 48
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0003,
+      "r2_y": 0.0019
+    }
+  },
+  {
+    "volume_id": "vol_13",
+    "shape": [
+      7,
+      7,
+      7
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 22
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 35
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          -3,
+          -3,
+          3
+        ],
+        "argmax_l1": 9,
+        "center_is_local_max": false,
+        "n_local_maxima": 22
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -3,
+          -3,
+          0
+        ],
+        "argmax_l1": 6,
+        "center_is_local_max": false,
+        "n_local_maxima": 21
+      },
+      "brenner": {
+        "argmax_offset": [
+          -3,
+          -3,
+          3
+        ],
+        "argmax_l1": 9,
+        "center_is_local_max": false,
+        "n_local_maxima": 12
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 49
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0022,
+      "r2_y": 0.0005
+    }
+  },
+  {
+    "volume_id": "vol_14",
+    "shape": [
+      11,
+      11,
+      11
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 48
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 64
+      },
+      "normvar": {
+        "argmax_offset": [
+          2,
+          0,
+          0
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": true,
+        "n_local_maxima": 20
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 100
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 92
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 94
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          2,
+          0,
+          0
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": true,
+        "n_local_maxima": 83
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0049,
+      "r2_y": 0.0042
+    }
+  },
+  {
+    "volume_id": "vol_15",
+    "shape": [
+      11,
+      11,
+      11
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 19
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 12
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 52
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 100
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 65
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 57
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0008,
+      "r2_y": 0.0009
+    }
+  },
+  {
+    "volume_id": "vol_16",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "polar_total": {
+        "argmax_offset": [
+          1,
+          -1,
+          -1
+        ],
+        "argmax_l1": 3,
+        "center_is_local_max": true,
+        "n_local_maxima": 12
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          -1,
+          -1
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": false,
+        "n_local_maxima": 8
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          -1,
+          -1
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": false,
+        "n_local_maxima": 10
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          -1
+        ],
+        "argmax_l1": 1,
+        "center_is_local_max": false,
+        "n_local_maxima": 24
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          -1,
+          -1
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": true,
+        "n_local_maxima": 13
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0093,
+      "r2_y": 0.0139
+    }
+  },
+  {
+    "volume_id": "vol_17",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          -1,
+          -1
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": false,
+        "n_local_maxima": 1
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          -1,
+          -1
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": false,
+        "n_local_maxima": 3
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          -1,
+          -1
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": false,
+        "n_local_maxima": 25
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          -1,
+          -1
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": false,
+        "n_local_maxima": 10
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          -1,
+          -1
+        ],
+        "argmax_l1": 2,
+        "center_is_local_max": false,
+        "n_local_maxima": 2
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0076,
+      "r2_y": 0.0052
+    }
+  },
+  {
+    "volume_id": "vol_18",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 17
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 50
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 14
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 25
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0634,
+      "r2_y": 0.0384
+    }
+  },
+  {
+    "volume_id": "vol_19",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 19
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 20
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 8
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 23
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.1157,
+      "r2_y": 0.0883
+    }
+  },
+  {
+    "volume_id": "vol_20",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 12
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 23
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 37
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 20
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 31
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0915,
+      "r2_y": 0.0863
+    }
+  },
+  {
+    "volume_id": "vol_21",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 8
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 8
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 13
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 21
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 25
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 14
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 28
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0062,
+      "r2_y": 0.0317
+    }
+  },
+  {
+    "volume_id": "vol_22",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 7
+      },
+      "normvar": {
+        "argmax_offset": [
+          4,
+          0,
+          -1
+        ],
+        "argmax_l1": 5,
+        "center_is_local_max": true,
+        "n_local_maxima": 10
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 18
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 40
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 9
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 21
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.122,
+      "r2_y": 0.1248
+    }
+  },
+  {
+    "volume_id": "vol_23",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      },
+      "normvar": {
+        "argmax_offset": [
+          4,
+          0,
+          -2
+        ],
+        "argmax_l1": 6,
+        "center_is_local_max": true,
+        "n_local_maxima": 10
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 20
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 36
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 15
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 23
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.1242,
+      "r2_y": 0.1298
+    }
+  },
+  {
+    "volume_id": "vol_24",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "normvar": {
+        "argmax_offset": [
+          4,
+          0,
+          0
+        ],
+        "argmax_l1": 4,
+        "center_is_local_max": true,
+        "n_local_maxima": 8
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 54
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.1446,
+      "r2_y": 0.1162
+    }
+  },
+  {
+    "volume_id": "vol_25",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 7
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 7
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          -1
+        ],
+        "argmax_l1": 1,
+        "center_is_local_max": false,
+        "n_local_maxima": 20
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -2,
+          -2,
+          2
+        ],
+        "argmax_l1": 6,
+        "center_is_local_max": false,
+        "n_local_maxima": 28
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          -1
+        ],
+        "argmax_l1": 1,
+        "center_is_local_max": false,
+        "n_local_maxima": 15
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          -1
+        ],
+        "argmax_l1": 1,
+        "center_is_local_max": false,
+        "n_local_maxima": 7
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0007,
+      "r2_y": 0.0003
+    }
+  },
+  {
+    "volume_id": "vol_26",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 10
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 20
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 54
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 26
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0001,
+      "r2_y": 0.0
+    }
+  },
+  {
+    "volume_id": "vol_27",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 7
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 36
+      },
+      "laplacian": {
+        "argmax_offset": [
+          1,
+          1,
+          -1
+        ],
+        "argmax_l1": 3,
+        "center_is_local_max": false,
+        "n_local_maxima": 52
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 41
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 14
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0004,
+      "r2_y": 0.0004
+    }
+  },
+  {
+    "volume_id": "vol_28",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 7
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 67
+      },
+      "laplacian": {
+        "argmax_offset": [
+          -4,
+          -4,
+          3
+        ],
+        "argmax_l1": 11,
+        "center_is_local_max": true,
+        "n_local_maxima": 70
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 54
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 23
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0004,
+      "r2_y": 0.0003
+    }
+  },
+  {
+    "volume_id": "vol_29",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 7
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 23
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 41
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 26
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 11
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0008,
+      "r2_y": 0.001
+    }
+  },
+  {
+    "volume_id": "vol_30",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 9
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 8
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 26
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 27
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 21
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 23
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 23
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.018,
+      "r2_y": 0.0203
+    }
+  },
+  {
+    "volume_id": "vol_31",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 9
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 11
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 35
+      },
+      "laplacian": {
+        "argmax_offset": [
+          1,
+          1,
+          -1
+        ],
+        "argmax_l1": 3,
+        "center_is_local_max": true,
+        "n_local_maxima": 34
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 34
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 30
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0083,
+      "r2_y": 0.0069
+    }
+  },
+  {
+    "volume_id": "vol_32",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 14
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 33
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 35
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 58
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 64
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 55
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 55
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0104,
+      "r2_y": 0.0063
+    }
+  },
+  {
+    "volume_id": "vol_33",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 6
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 28
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 56
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 28
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 35
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.007,
+      "r2_y": 0.0074
+    }
+  },
+  {
+    "volume_id": "vol_34",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          4
+        ],
+        "argmax_l1": 4,
+        "center_is_local_max": true,
+        "n_local_maxima": 7
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 11
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 26
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 12
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 13
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0484,
+      "r2_y": 0.035
+    }
+  },
+  {
+    "volume_id": "vol_35",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          -1,
+          0
+        ],
+        "argmax_l1": 1,
+        "center_is_local_max": false,
+        "n_local_maxima": 2
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          -1,
+          0
+        ],
+        "argmax_l1": 1,
+        "center_is_local_max": false,
+        "n_local_maxima": 5
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 4
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 35
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 50
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 44
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 25
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0015,
+      "r2_y": 0.0008
+    }
+  },
+  {
+    "volume_id": "vol_36",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 28
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 37
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 52
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 41
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 30
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.006,
+      "r2_y": 0.0048
+    }
+  },
+  {
+    "volume_id": "vol_37",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 7
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 23
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 9
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 13
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0241,
+      "r2_y": 0.0199
+    }
+  },
+  {
+    "volume_id": "vol_38",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 14
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 13
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 22
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 14
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 5
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0119,
+      "r2_y": 0.0111
+    }
+  },
+  {
+    "volume_id": "vol_39",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 1
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "normvar": {
+        "argmax_offset": [
+          -3,
+          -3,
+          4
+        ],
+        "argmax_l1": 10,
+        "center_is_local_max": true,
+        "n_local_maxima": 20
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 13
+      },
+      "laplacian": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 37
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 13
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 8
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0143,
+      "r2_y": 0.0152
+    }
+  },
+  {
+    "volume_id": "vol_40",
+    "shape": [
+      9,
+      9,
+      9
+    ],
+    "metrics": {
+      "steer_lmin_s2": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 3
+      },
+      "polar_total": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 2
+      },
+      "normvar": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 15
+      },
+      "tenengrad": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 38
+      },
+      "laplacian": {
+        "argmax_offset": [
+          2,
+          -4,
+          4
+        ],
+        "argmax_l1": 10,
+        "center_is_local_max": true,
+        "n_local_maxima": 62
+      },
+      "brenner": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 39
+      },
+      "fft_net_mid": {
+        "argmax_offset": [
+          0,
+          0,
+          0
+        ],
+        "argmax_l1": 0,
+        "center_is_local_max": true,
+        "n_local_maxima": 30
+      }
+    },
+    "dz_aniso_r2": {
+      "r2_x": 0.0043,
+      "r2_y": 0.0036
+    }
+  }
+]

@@ -1,0 +1,77 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[helvet]{sfmath}
+\usepackage[scaled=.94]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=0.84in,top=0.74in,bottom=0.74in]{geometry}
+\usepackage{graphicx,amsmath,booktabs,microtype,caption,titlesec}
+\usepackage[hidelinks]{hyperref}
+\titleformat{\section}{\large\bfseries}{\thesection.}{.5em}{}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\captionsetup{font={small,sf},labelfont=bf,labelsep=period,justification=justified,
+ singlelinecheck=false,skip=4pt}
+\renewcommand{\figurename}{Fig.}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{2pt}
+\setlength{\intextsep}{8pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\pagestyle{empty}
+\newcommand{\paper}[3]{%
+\hypersetup{pdftitle={#1},pdfauthor={#2}}%
+\begin{center}
+{\fontsize{16}{18.5}\selectfont\bfseries #1\par}
+\vspace{5pt}
+{\normalsize #2\par}
+{\small Microscopy Hackathon 3, Project #3\par}
+\end{center}}
+\newcommand{\refs}{\section*{References}\small\setlength{\parindent}{0pt}}
+\begin{document}
+\paper{Joint correction of focus and astigmatism in scanning electron microscopy under a limited image budget}{Gabe Graves}{3.25}
+
+\section*{Abstract}
+We evaluated simultaneous correction of focus and astigmatism in scanning electron microscopy. Given ten frames per trial in SEM-FASTGym~[1], a transformer controller stopped at the expert setting on 76.8\% of starts, averaged over 40 volumes. Quadratic search reached 21.5\% under the same movement rules. With 25 frames the rates were 87.7\% and 86.2\%. Restricting the learned controller to single-axis movements reduced its ten-frame result to 50.6\%.
+
+\section{Methods}
+In the simulator's Gaussian beam model, let $a$ denote scaled defocus and $b$ and $c$ the two transformed stigmator errors. The blur covariance contains an isotropic term $a^2+b^2+c^2$ and directional terms $2ab$ and $2ac$. All three terms are unchanged when the signs of the three errors are reversed. Changing focus by a known amount $\Delta a$ changes the directional terms by $2b\,\Delta a$ and $2c\,\Delta a$. We therefore acquired a second image one focus step from the first.
+
+In preliminary fits, changes in a single Fourier band explained little of the variation in the stigmator errors. PhysTraj (version 2) measures gradients at five scales and Fourier power and direction in six bands. A four-layer transformer uses changes in these features and relative lens settings to predict a move from the sharpest position visited. The controller checks nearby positions before stopping (Fig.~1).
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.90\linewidth]{plots/replay.png}
+\caption{Two runs with the same network on volume 1. Initial focus and stigmator offsets were $(-3,-3,+3)$ grid steps. Joint moves allow up to three steps per axis from the best setting and a direct return. Single-axis moves allow one or two steps. Frames include the initial acquisition. Each crop shows the same 372~\texttimes{}~288 pixels of the 388~\texttimes{}~388 frame.}
+\end{figure}
+
+We used all 25,346 starts in 40 volumes acquired on a Hitachi SU7000. Each of five folds assigned 32 volumes to training and eight to evaluation. Training the 648,725-parameter network with AdamW in single precision took 317--349~s per fold on one NVIDIA RTX PRO 6000 Blackwell GPU. Only the evaluator knew the expert setting. A correct stop required an exact match on all three axes.
+\clearpage
+
+\section{Results}
+The joint controller first reached the target on frame four (Fig.~1). It checked three less sharp neighbors and returned on frame eight. The single-axis controller reached the target on frame seven and stopped on frame ten. Checking neighbors costs frames, but the sharpness measure has multiple local maxima in 23 of the 40 volumes.
+
+At ten frames PhysTraj exceeded quadratic search by 55.2 percentage points under the same joint movement rules (Fig.~2). At 25 frames the difference was 1.5 points. Including failures, quadratic search used 18.8 frames on average at this limit and PhysTraj used 11.0.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=.90\linewidth]{plots/budgets.png}
+\caption{Exact stops at two frame limits. Each bar covers 25,346 starts with equal weight per volume. The first two controllers allow joint moves. The remaining three use single-axis moves. The supplied PPO was trained on all volumes. The simulator synthesizes images up to two steps beyond the grid and terminates larger excursions.}
+\end{figure}
+
+The supplied controller trained by proximal policy optimization (PPO)~[2] reached 73.2\% at 25 frames on its training volumes. Our PPO implementation used one CPU thread per fold, one seed per fold and 1,500,160 steps per fit. It reached 54.2\% on the excluded volumes. It used all 25 frames without stopping on 9,498 starts. The two PPO results have different training coverage.
+
+Pooling the joint controller's 21,567 exact stops, 3,162 incorrect stops and 617 exits at 25 frames gives 85.1\% exact stops. This calculation weights larger volumes more heavily.
+
+\section{Discussion}
+The single-axis comparison changes step size, allowed directions and the final return rule together. The quadratic comparison retains the same movement rules. Neither separates the effect of the focus probe from the image features, model or stopping rule.
+
+At 25 frames the five joint-controller fold means ranged from 81.8\% to 95.1\% (standard deviation 4.5 percentage points). The 1.5-point difference from quadratic search is small on this scale. We used the first fold, which scored 95.1\%, to refine the stopping criterion. The remaining four averaged 85.8\%. The split excludes volumes, but specimen identities are unavailable. Performance on new materials and settling time on an instrument remain unmeasured.
+
+\refs
+[1] K. Zhang et al. \href{https://github.com/zzy-kevin/SEM-FASTGym}{SEM-FASTGym}, version 1.0. \href{https://doi.org/10.5281/zenodo.25042491}{doi:10.5281/zenodo.25042491}.
+
+[2] J. Schulman et al. \href{https://arxiv.org/abs/1707.06347}{Proximal Policy Optimization Algorithms}. arXiv 1707.06347 (2017).
+
+\textbf{Reproduction.} Run \texttt{python replay.py} on the 13 included micrographs from volume 1. The CPU replay uses ONNX Runtime. Training settings and per-fold times accompany the code.
+
+\textbf{AI assistance.} GPT-6.3 Astra drafted the report and narration and assisted with code. Inkling v4.2 and Smaug helped edit the text. Chatterbox synthesized the voice.
+\end{document}

@@ -1,0 +1,116 @@
+WEBVTT
+
+00:00:00.333 --> 00:00:03.608
+See that little round edge,
+just left of center?
+
+00:00:03.633 --> 00:00:06.808
+Here's what it looked like
+four frames into the run.
+
+00:00:06.833 --> 00:00:09.313
+And here's where we started.
+
+00:00:09.700 --> 00:00:13.375
+Those streaks make it hard to tell
+which way to turn the focus knob.
+
+00:00:13.400 --> 00:00:18.352
+And if the beam is stretched,
+focus alone won't fix it.
+
+00:00:18.733 --> 00:00:22.648
+So let's go back and watch
+how the controller figured it out.
+
+00:00:22.673 --> 00:00:25.648
+We're replaying recorded microscope images,
+
+00:00:25.673 --> 00:00:28.392
+and we've got ten, including this one.
+
+00:00:28.800 --> 00:00:31.895
+First, we move the focus by one step.
+
+00:00:31.920 --> 00:00:33.995
+See how the streaks soften?
+
+00:00:34.020 --> 00:00:35.935
+We know which way we moved,
+
+00:00:35.960 --> 00:00:40.352
+so now we can measure how the blur
+changed in different directions.
+
+00:00:40.733 --> 00:00:44.504
+A small transformer uses those changes
+to suggest a correction.
+
+00:00:44.529 --> 00:00:48.344
+We can adjust focus
+and both stigmators together.
+
+00:00:48.369 --> 00:00:51.174
+Watch that edge come back.
+
+00:00:51.567 --> 00:00:53.482
+Now I'd be tempted to stop here.
+
+00:00:53.507 --> 00:00:56.282
+The controller tries three more settings.
+
+00:00:56.307 --> 00:01:02.418
+A little less focus, a little more,
+and one change in stigmation.
+
+00:01:02.800 --> 00:01:05.215
+All three scored lower for sharpness.
+
+00:01:05.240 --> 00:01:07.095
+So on frame eight,
+
+00:01:07.120 --> 00:01:10.898
+we go right back to the setting
+we had on frame four.
+
+00:01:11.300 --> 00:01:14.295
+Give the same network
+one control at a time,
+
+00:01:14.320 --> 00:01:19.400
+and it takes all ten frames
+to finish at that very same spot.
+
+00:01:19.800 --> 00:01:23.135
+For a fairer comparison,
+let's give a quadratic search
+
+00:01:23.160 --> 00:01:24.855
+the same freedom to move.
+
+00:01:24.880 --> 00:01:31.993
+Across forty regions, how often did each
+method stop exactly where the expert did?
+
+00:01:32.400 --> 00:01:37.115
+With ten frames, the learned controller
+averaged about seventy-seven percent,
+
+00:01:37.140 --> 00:01:40.415
+and the search managed twenty-two.
+
+00:01:40.440 --> 00:01:42.715
+Give them twenty-five frames,
+
+00:01:42.740 --> 00:01:45.867
+and they're barely a point and a half apart.
+
+00:01:46.267 --> 00:01:48.262
+That's where the image budget matters.
+
+00:01:48.287 --> 00:01:53.562
+And since the same specimen can turn up
+in different regions, we still need
+
+00:01:53.587 --> 00:01:55.994
+to try this on a new material.
