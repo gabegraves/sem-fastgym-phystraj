@@ -1,112 +1,112 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:04.183
-See that curved edge on frame four? Here's where we
+00:00:00.400 --> 00:00:02.260
+Hi, I'm Gabe Graves from Trained Matter.
 
-00:00:04.183 --> 00:00:07.937
-started. Every scan takes time and adds exposure.
+00:00:02.740 --> 00:00:10.800
+Before a scanning electron microscope gives you a sharp image, someone has to set three controls: focus, and two stigmators that make the beam round.
 
-00:00:08.233 --> 00:00:11.987
-The beam can damage sensitive samples and leave carbon
+00:00:11.560 --> 00:00:15.180
+Every trial frame costs time, and puts more electron dose on the specimen.
 
-00:00:11.987 --> 00:00:15.601
-deposits. See those streaks? Focus alone can't fix a
+00:00:16.200 --> 00:00:17.520
+Here's what a wrong setting looks like.
 
-00:00:15.601 --> 00:00:16.763
-stretched beam.
+00:00:17.620 --> 00:00:20.960
+This is a recorded micrograph, out of focus and astigmatic.
 
-00:00:17.100 --> 00:00:20.730
-We're replaying recorded microscope images. We get ten
+00:00:21.120 --> 00:00:22.080
+See those streaks?
 
-00:00:20.730 --> 00:00:24.360
-frames, including this one. The controller has to stop
+00:00:22.200 --> 00:00:25.700
+The beam is stretched in one direction, and focus alone can't fix that.
 
-00:00:24.360 --> 00:00:25.892
-where the expert did.
+00:00:26.433 --> 00:00:27.373
+The hard part is the sign.
 
-00:00:26.200 --> 00:00:29.901
-In the beam model, reversing all three errors leaves
+00:00:27.633 --> 00:00:31.993
+In a simple beam model, if you reverse all three errors, the blur looks exactly the same.
 
-00:00:29.901 --> 00:00:33.745
-the blur unchanged. Watch the streaks change after one
+00:00:32.113 --> 00:00:34.413
+So one frame can't tell you which way to turn.
 
-00:00:33.745 --> 00:00:34.648
-focus step.
+00:00:34.593 --> 00:00:37.113
+A known step in focus breaks that symmetry.
 
-00:00:34.967 --> 00:00:38.381
-On real, textured specimens, a simple fit in one
+00:00:38.067 --> 00:00:40.607
+Challenge three twenty-five turns this into a benchmark.
 
-00:00:38.381 --> 00:00:42.152
-frequency band failed. We trained a small transformer
+00:00:40.907 --> 00:00:46.287
+It replays recorded images from a Hitachi microscope: forty regions on ten specimens.
 
-00:00:42.152 --> 00:00:45.638
-to use the probe and detail at several scales and
+00:00:46.647 --> 00:00:48.727
+Nothing here drives a live instrument.
 
-00:00:45.638 --> 00:00:49.315
-frequencies to adjust all three controls together.
+00:00:49.067 --> 00:00:53.507
+The controller gets ten frames, and has to stop exactly where the expert did.
 
-00:00:49.667 --> 00:00:52.733
-We're at the target, but the controller doesn't know
+00:00:54.200 --> 00:00:55.933
+I trained a small transformer for this.
 
-00:00:52.733 --> 00:00:55.918
-it. It checks the focus on either side and then checks
+00:00:56.173 --> 00:01:02.453
+It reads edge and frequency measurements from the frames so far, and predicts one joint move for all three controls.
 
-00:00:55.918 --> 00:00:56.864
-one stigmator.
+00:01:03.467 --> 00:01:03.967
+Here's one replay.
 
-00:00:57.167 --> 00:01:00.795
-All three showed less detail in the weakest direction.
+00:01:04.227 --> 00:01:05.247
+Frame one is the start.
 
-00:01:00.795 --> 00:01:04.289
-That's four frames to get here and four to check and
+00:01:05.467 --> 00:01:06.907
+Frame two is the focus probe.
 
-00:01:04.289 --> 00:01:04.880
-return.
+00:01:07.267 --> 00:01:10.207
+Two joint moves later, frame four is sitting on the expert's setting.
 
-00:01:05.267 --> 00:01:09.140
-With the same network moving one control at a time, we
+00:01:10.967 --> 00:01:11.827
+It can't know that yet.
 
-00:01:09.140 --> 00:01:12.201
-get there on frame seven and stop on ten.
+00:01:12.027 --> 00:01:15.747
+So it checks focus on either side, then one stigmator.
 
-00:01:12.533 --> 00:01:16.421
-Quadratic search fits a curve to sharpness and moves
+00:01:16.107 --> 00:01:18.907
+All three are less sharp, so it goes back and stops.
 
-00:01:16.421 --> 00:01:20.383
-all three controls too. We gave each of forty regions
+00:01:19.567 --> 00:01:20.587
+Eight frames in all.
 
-00:01:20.383 --> 00:01:21.474
-equal weight.
+00:01:21.367 --> 00:01:24.667
+The baseline is a quadratic search, which fits a curve to sharpness.
 
-00:01:21.767 --> 00:01:24.609
-Within ten frames, the network averaged about
+00:01:24.947 --> 00:01:32.027
+From the same starts, with ten frames, my controller stops exactly on the expert setting about seventy-seven percent of the time.
 
-00:01:24.609 --> 00:01:27.893
-seventy-seven percent exact stops against twenty-two
+00:01:32.047 --> 00:01:33.747
+The search manages twenty-two.
 
-00:01:27.893 --> 00:01:30.987
-for search. At twenty-five frames, they're just a
+00:01:34.800 --> 00:01:37.760
+Give them both twenty-five frames, and the gap shrinks to a point and a half.
 
-00:01:30.987 --> 00:01:32.560
-point and a half apart.
+00:01:37.940 --> 00:01:40.760
+So the learned controller buys speed, not final accuracy.
 
-00:01:33.000 --> 00:01:36.382
-In volume thirty-five, sharpness peaked one step off
+00:01:41.700 --> 00:01:43.100
+And it fails in a way worth seeing.
 
-00:01:36.382 --> 00:01:39.504
-target. With a limit of twenty-five frames, only
+00:01:43.300 --> 00:01:49.240
+In one region, volume thirty-five, the image is sharpest one stigmator step away from where the expert stopped.
 
-00:01:39.504 --> 00:01:42.821
-forty-eight of seven hundred and twenty-nine starts
+00:01:49.620 --> 00:01:53.580
+Only forty-eight of seven hundred twenty-nine starts ended exactly right.
 
-00:01:42.821 --> 00:01:44.242
-ended exactly right.
+00:01:54.300 --> 00:01:54.680
+Two limits.
 
-00:01:44.600 --> 00:01:48.614
-Fold zero helped us decide when to stop. Specimens may
+00:01:54.920 --> 00:01:59.860
+I tuned the stopping rule on one of the five folds, and specimens can repeat across folds.
 
-00:01:48.614 --> 00:01:52.479
-repeat across folds. We still need a microscope test
+00:02:00.080 --> 00:02:02.160
+So this says nothing yet about new materials.
 
-00:01:52.479 --> 00:01:53.863
-on new materials.
+00:02:02.460 --> 00:02:07.240
+The first real experiment is a live microscope, on a specimen the controller has never seen.

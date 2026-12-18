@@ -1,40 +1,40 @@
-# Joint focus and astigmatism correction in ten SEM frames
+# Focus and astigmatism in ten frames: SEM-FASTGym
 
-Gabe Graves · Microscopy Hackathon 3.25
+Gabe Graves, Trained Matter · Microscopy Hackathon 3.25
 
 [Film](demo_325_sem_fastgym.mp4) · [English captions](demo_325_sem_fastgym.vtt) · [Replay instructions](README.md)
 
-The controller operates on recorded microscope images. The film follows one field at the same magnification across changes in focus and both stigmators. GPT-6.3 Astra wrote the script and assembled the images. Chatterbox generated the English voice locally.
+Every micrograph is a recorded Hitachi SU7000 frame from the SEM-FASTGym development example (volume 1), replayed offline; no live instrument is driven. The beam cross-sections at 0:23 and 0:26–0:38 are schematics of a Gaussian beam model. Results from 1:21 are development results over five folds. Claude Fable 5.2 wrote the script and assembled the film. The narration is synthetic speech in a voice cloned from Gabe Graves's own recording.
 
 ## Narration
 
-**00:00.400–00:08.233**  See that curved edge on frame four? Here's where we started. Every scan takes time and adds exposure.
+Times mark where each passage starts.
 
-**00:08.233–00:17.100**  The beam can damage sensitive samples and leave carbon deposits. See those streaks? Focus alone can't fix a stretched beam.
+**0:00.4**  Hi, I'm Gabe Graves from Trained Matter. Before a scanning electron microscope gives you a sharp image, someone has to set three controls: focus, and two stigmators that make the beam round. Every trial frame costs time, and puts more electron dose on the specimen.
 
-**00:17.100–00:26.200**  We're replaying recorded microscope images. We get ten frames, including this one. The controller has to stop where the expert did.
+**0:16.2**  Here's what a wrong setting looks like. This is a recorded micrograph, out of focus and astigmatic. See those streaks? The beam is stretched in one direction, and focus alone can't fix that.
 
-**00:26.200–00:34.967**  In the beam model, reversing all three errors leaves the blur unchanged. Watch the streaks change after one focus step.
+**0:26.4**  The hard part is the sign. In a simple beam model, if you reverse all three errors, the blur looks exactly the same. So one frame can't tell you which way to turn. A known step in focus breaks that symmetry.
 
-**00:34.967–00:49.667**  On real, textured specimens, a simple fit in one frequency band failed. We trained a small transformer to use the probe and detail at several scales and frequencies to adjust all three controls together.
+**0:38.1**  Challenge three twenty-five turns this into a benchmark. It replays recorded images from a Hitachi microscope: forty regions on ten specimens. Nothing here drives a live instrument. The controller gets ten frames, and has to stop exactly where the expert did.
 
-**00:49.667–00:57.167**  We're at the target, but the controller doesn't know it. It checks the focus on either side and then checks one stigmator.
+**0:54.2**  I trained a small transformer for this. It reads edge and frequency measurements from the frames so far, and predicts one joint move for all three controls.
 
-**00:57.167–01:05.267**  All three showed less detail in the weakest direction. That's four frames to get here and four to check and return.
+**1:03.5**  Here's one replay. Frame one is the start. Frame two is the focus probe. Two joint moves later, frame four is sitting on the expert's setting.
 
-**01:05.267–01:12.533**  With the same network moving one control at a time, we get there on frame seven and stop on ten.
+**1:11.0**  It can't know that yet. So it checks focus on either side, then one stigmator. All three are less sharp, so it goes back and stops. Eight frames in all.
 
-**01:12.533–01:21.767**  Quadratic search fits a curve to sharpness and moves all three controls too. We gave each of forty regions equal weight.
+**1:21.4**  The baseline is a quadratic search, which fits a curve to sharpness. From the same starts, with ten frames, my controller stops exactly on the expert setting about seventy-seven percent of the time. The search manages twenty-two.
 
-**01:21.767–01:33.000**  Within ten frames, the network averaged about seventy-seven percent exact stops against twenty-two for search. At twenty-five frames, they're just a point and a half apart.
+**1:34.8**  Give them both twenty-five frames, and the gap shrinks to a point and a half. So the learned controller buys speed, not final accuracy.
 
-**01:33.000–01:44.600**  In volume thirty-five, sharpness peaked one step off target. With a limit of twenty-five frames, only forty-eight of seven hundred and twenty-nine starts ended exactly right.
+**1:41.7**  And it fails in a way worth seeing. In one region, volume thirty-five, the image is sharpest one stigmator step away from where the expert stopped. Only forty-eight of seven hundred twenty-nine starts ended exactly right.
 
-**01:44.600–01:54.367**  Fold zero helped us decide when to stop. Specimens may repeat across folds. We still need a microscope test on new materials.
+**1:54.3**  Two limits. I tuned the stopping rule on one of the five folds, and specimens can repeat across folds. So this says nothing yet about new materials. The first real experiment is a live microscope, on a specimen the controller has never seen.
 
 ## How to reproduce the example
 
-The [fold 0 network](deploy/phys40_v2_fold0_onnx/deploy_meta.json) started at the same [volume 1 setting](example/paths.json) for both illustrated paths. Each acquisition counted toward the ten-frame budget. The two paths differ in the available moves and return rule. The controller saw the image features and relative moves. The evaluator could also see the target coordinates.
+The [fold 0 network](deploy/phys40_v2_fold0_onnx/deploy_meta.json) started at the [volume 1 setting](example/paths.json) shown in the film. Each acquisition counted toward the ten-frame budget. The replay also checks a single-axis path from the same start, which the film does not show. The controller saw the image features and relative moves. The evaluator could also see the target coordinates.
 
 The first joint visit to the target was frame four. The next three acquisitions scored lower for sharpness. Frame eight returned to the same setting as frame four. The replay checks the path and stop decisions. It also checks two additional installation examples with the all-volume model. See the [training record](TRAINING.md) for hardware and data selection.
 

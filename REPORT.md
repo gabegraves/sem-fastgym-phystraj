@@ -108,7 +108,7 @@ The [Fold 0](deploy/phys40_v2_fold0_onnx/parity_check.json) and [all-volume](dep
 
 ### Credits
 
-Gabe Graves is the sole entrant. GPT-6.3 Astra assisted with analysis, the replay and writing. Chatterbox synthesized the narration. Kevin Zhang and coauthors provided the simulator, split and micrographs. The [README](README.md#code-and-credits) credits the voice, upstream simulator, data authors and licenses. The [development log](decisions.tsv) records which choices used validation feedback.
+Gabe Graves is the sole entrant. GPT-6.3 Astra assisted with analysis, the replay and writing. Claude Fable 5.2 wrote the narration and assembled the film. The narration is synthetic speech. Kevin Zhang and coauthors provided the simulator, split and micrographs. The [README](README.md#code-and-credits) credits the voice, upstream simulator, data authors and licenses. The [development log](decisions.tsv) records which choices used validation feedback.
 
 ## Offline replay on December 17, 2026
 
