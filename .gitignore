@@ -6,3 +6,4 @@ models/
 SEM-FASTGym/
 .pytest_cache/
 *.egg-info/
+build/

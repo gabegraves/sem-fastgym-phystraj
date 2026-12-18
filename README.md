@@ -1,6 +1,6 @@
 # Joint focus and stigmation correction under a ten-frame limit in SEM-FASTGym
 
-**Gabe Graves** · Microscopy Hackathon 3 · Challenge 3.25 · SEM-FASTGym
+**Gabe Graves (Trained Matter)** · Microscopy Hackathon 3 · Challenge 3.25 · SEM-FASTGym
 
 [Watch the film](demo_325_sem_fastgym.mp4) · [English captions](demo_325_sem_fastgym.vtt) · [Read the two-page summary](SUMMARY.pdf) · [Technical report](REPORT.md)
 
@@ -76,4 +76,4 @@ uv pip install --python .venv/bin/python pillow==13.0.0
 
 - [Reward card](REWARD_CARD.md) documents the 91-feature physical state representation, matched joint vs single-axis action rules, 10- and 25-frame budgets, independent 5-fold verification, and transfer boundary.
 - [Pitfalls and pre-checks](PITFALLS.md) lists the observed optical and evaluation pitfalls (single-frame Gaussian sign degeneracy, multi-modal sharpness peaks in 23/40 volumes, out-of-bounds exits, budget-regime dependence against quadratic search, PPO sample inefficiency, and Fold-0 stopping selection) with executable guards.
-- **Next physical experiment:** Evaluate the frozen ONNX controller (`34.0 ms`/step on CPU, zero LLM calls) on two independently labeled unseen specimen classes on a physical SEM, measuring real lens settling time, magnetic hysteresis, and hard boundary clamps under a 10-frame dose budget.
+- **Next physical experiment:** Evaluate the frozen ONNX controller (`34.0 ms`/step on CPU for Fold 0, zero LLM calls) on two independently labeled unseen specimen classes on a physical SEM, measuring real lens settling time, magnetic hysteresis, and hard boundary clamps under a 10-frame dose budget.

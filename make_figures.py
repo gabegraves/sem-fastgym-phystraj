@@ -70,12 +70,12 @@ def bars():
     im = Image.new("RGB", (1836, 650), white)
     d = ImageDraw.Draw(im)
     for j, cap in enumerate([10, 25]):
-        x = 444 + 715 * j
+        x = 444 + 720 * j
         d.text((x, 32), f"{cap} frames", ink, font(48, "Heavy"), anchor="lm")
         for a in [0, 50, 100]:
-            xx = x + 5.4 * a
+            xx = x + 6 * a
             d.line([(xx, 88), (xx, 572)], "#c9d6da", 3)
-            d.text((xx, 612), str(a) + "%", dim, font(32), anchor="mm")
+            d.text((xx, 612), str(a) + "%", dim, font(34), anchor="mm")
         for i, (m, label, col) in enumerate(
             [
                 ("phys40_v2_jump", "Joint moves", green),
@@ -96,13 +96,17 @@ def bars():
                     anchor="lm",
                 )
             val = metric(m, cap)
-            d.rectangle((x, y - 17, x + 5.4 * val, y + 40), fill=col)
+            end = x + 6 * val
+            d.rectangle((x, y - 17, end, y + 40), fill=col)
+            label = f"{val:.2f}%"
+            face = font(41, "Heavy")
+            inside = end - x >= d.textlength(label, font=face) + 32
             d.text(
-                (x + 5.4 * val + 17, y + 10),
-                f"{val:.1f}%",
-                col,
-                font(42, "Heavy"),
-                anchor="lm",
+                (end - 16 if inside else end + 16, y + 10),
+                label,
+                white if inside else col,
+                face,
+                anchor="rm" if inside else "lm",
             )
     im.save(OUT / "budgets.png")
 

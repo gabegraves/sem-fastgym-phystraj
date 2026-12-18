@@ -1,4 +1,4 @@
-# Focus and astigmatism in SEM-FASTGym
+# Joint focus and astigmatism correction in ten SEM frames
 
 Gabe Graves · Microscopy Hackathon 3.25
 
@@ -8,27 +8,29 @@ The controller operates on recorded microscope images. The film follows one fiel
 
 ## Narration
 
-**00:00**  See that little round edge, just left of center? Here's what it looked like four frames into the run. And here's where we started.
+**00:00.400–00:08.233**  See that curved edge on frame four? Here's where we started. Every scan takes time and adds exposure.
 
-**00:10**  Those streaks make it hard to tell which way to turn the focus knob. And if the beam is stretched, focus alone won't fix it.
+**00:08.233–00:17.100**  The beam can damage sensitive samples and leave carbon deposits. See those streaks? Focus alone can't fix a stretched beam.
 
-**00:19**  So let's go back and watch how the controller figured it out. We're replaying recorded microscope images, and we've got ten, including this one.
+**00:17.100–00:26.200**  We're replaying recorded microscope images. We get ten frames, including this one. The controller has to stop where the expert did.
 
-**00:29**  First, we move the focus by one step. See how the streaks soften? We know which way we moved, so now we can measure how the blur changed in different directions.
+**00:26.200–00:34.967**  In the beam model, reversing all three errors leaves the blur unchanged. Watch the streaks change after one focus step.
 
-**00:41**  A small transformer uses those changes to suggest a correction. We can adjust focus and both stigmators together. Watch that edge come back.
+**00:34.967–00:49.667**  On real, textured specimens, a simple fit in one frequency band failed. We trained a small transformer to use the probe and detail at several scales and frequencies to adjust all three controls together.
 
-**00:52**  Now I'd be tempted to stop here. The controller tries three more settings. A little less focus, a little more, and one change in stigmation.
+**00:49.667–00:57.167**  We're at the target, but the controller doesn't know it. It checks the focus on either side and then checks one stigmator.
 
-**01:03**  All three scored lower for sharpness. So on frame eight, we go right back to the setting we had on frame four.
+**00:57.167–01:05.267**  All three showed less detail in the weakest direction. That's four frames to get here and four to check and return.
 
-**01:11**  Give the same network one control at a time, and it takes all ten frames to finish at that very same spot.
+**01:05.267–01:12.533**  With the same network moving one control at a time, we get there on frame seven and stop on ten.
 
-**01:20**  For a fairer comparison, let's give a quadratic search the same freedom to move. Across forty regions, how often did each method stop exactly where the expert did?
+**01:12.533–01:21.767**  Quadratic search fits a curve to sharpness and moves all three controls too. We gave each of forty regions equal weight.
 
-**01:32**  With ten frames, the learned controller averaged about seventy seven percent, and the search managed twenty two. Give them twenty five frames, and they're barely a point and a half apart.
+**01:21.767–01:33.000**  Within ten frames, the network averaged about seventy-seven percent exact stops against twenty-two for search. At twenty-five frames, they're just a point and a half apart.
 
-**01:46**  That's where the image budget matters. And since the same specimen can turn up in different regions, we still need to try this on a new material.
+**01:33.000–01:44.600**  In volume thirty-five, sharpness peaked one step off target. With a limit of twenty-five frames, only forty-eight of seven hundred and twenty-nine starts ended exactly right.
+
+**01:44.600–01:54.367**  Fold zero helped us decide when to stop. Specimens may repeat across folds. We still need a microscope test on new materials.
 
 ## How to reproduce the example
 
@@ -36,6 +38,6 @@ The [fold 0 network](deploy/phys40_v2_fold0_onnx/deploy_meta.json) started at th
 
 The first joint visit to the target was frame four. The next three acquisitions scored lower for sharpness. Frame eight returned to the same setting as frame four. The replay checks the path and stop decisions. It also checks two additional installation examples with the all-volume model. See the [training record](TRAINING.md) for hardware and data selection.
 
-For the comparison across 40 regions, the film rounds the [equal-volume rates](results/cv5_master_summary.json) to whole percentages in speech. The ten-frame results were 76.8% for the joint controller and 21.5% for quadratic search. At 25 frames they were 87.7% and 86.2%. We used fold 0 in development. The [report](REPORT.md) explains why these results cannot establish transfer to a new specimen.
+For the comparison across 40 regions, the film rounds the [equal-volume rates](results/cv5_master_summary.json) to whole percentages in speech. The ten-frame results were 76.75% for the joint controller and 21.55% for quadratic search. At 25 frames they were 87.69% and 86.16%. In [volume 35](results/per_volume_budget25.json), the joint controller matched the expert on 48 of 729 starts with the 25-frame cap. We used fold 0 in development. The [report](REPORT.md) explains why these results cannot establish transfer to a new specimen.
 
 Kevin Zhang and coauthors supplied the [SEM-FASTGym V1.0 micrographs](https://doi.org/10.5281/zenodo.25042491) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The film uses aligned crops, enlargement and annotations.

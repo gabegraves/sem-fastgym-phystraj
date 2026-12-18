@@ -1,77 +1,60 @@
-\documentclass[11pt,letterpaper]{article}
+\documentclass[11pt,a4paper]{article}
 \usepackage[T1]{fontenc}
+\usepackage{fix-cm}
 \usepackage[helvet]{sfmath}
 \usepackage[scaled=.94]{helvet}
 \renewcommand{\familydefault}{\sfdefault}
-\usepackage[margin=0.84in,top=0.74in,bottom=0.74in]{geometry}
-\usepackage{graphicx,amsmath,booktabs,microtype,caption,titlesec}
-\usepackage[hidelinks]{hyperref}
-\titleformat{\section}{\large\bfseries}{\thesection.}{.5em}{}
-\titlespacing*{\section}{0pt}{10pt}{4pt}
-\captionsetup{font={small,sf},labelfont=bf,labelsep=period,justification=justified,
- singlelinecheck=false,skip=4pt}
-\renewcommand{\figurename}{Fig.}
-\setlength{\parindent}{1.4em}
-\setlength{\parskip}{2pt}
-\setlength{\intextsep}{8pt}
-\setlength{\abovedisplayskip}{6pt}
-\setlength{\belowdisplayskip}{6pt}
+\usepackage[a4paper,hmargin=43bp,vmargin=37bp]{geometry}
+\usepackage{graphicx,amsmath,booktabs,microtype,xcolor}
+\definecolor{ref}{HTML}{145C68}
+\usepackage[colorlinks,urlcolor=ref,pdfauthor={Gabe Graves}]{hyperref}
 \pagestyle{empty}
-\newcommand{\paper}[3]{%
-\hypersetup{pdftitle={#1},pdfauthor={#2}}%
-\begin{center}
-{\fontsize{16}{18.5}\selectfont\bfseries #1\par}
-\vspace{5pt}
-{\normalsize #2\par}
-{\small Microscopy Hackathon 3, Project #3\par}
-\end{center}}
-\newcommand{\refs}{\section*{References}\small\setlength{\parindent}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\head}[1]{\par\vspace{2pt}{\bfseries\fontsize{13}{15}\selectfont #1\par}\nopagebreak}
+\newcommand{\plot}[1]{{\centering\includegraphics[width=.86\linewidth]{#1}\par}}
 \begin{document}
-\paper{Joint correction of focus and astigmatism in scanning electron microscopy under a limited image budget}{Gabe Graves}{3.25}
+\fontsize{10.9}{13.1}\selectfont
 
-\section*{Abstract}
-We evaluated simultaneous correction of focus and astigmatism in scanning electron microscopy. Given ten frames per trial in SEM-FASTGym~[1], a transformer controller stopped at the expert setting on 76.8\% of starts, averaged over 40 volumes. Quadratic search reached 21.5\% under the same movement rules. With 25 frames the rates were 87.7\% and 86.2\%. Restricting the learned controller to single-axis movements reduced its ten-frame result to 50.6\%.
-
-\section{Methods}
-In the simulator's Gaussian beam model, let $a$ denote scaled defocus and $b$ and $c$ the two transformed stigmator errors. The blur covariance contains an isotropic term $a^2+b^2+c^2$ and directional terms $2ab$ and $2ac$. All three terms are unchanged when the signs of the three errors are reversed. Changing focus by a known amount $\Delta a$ changes the directional terms by $2b\,\Delta a$ and $2c\,\Delta a$. We therefore acquired a second image one focus step from the first.
-
-In preliminary fits, changes in a single Fourier band explained little of the variation in the stigmator errors. PhysTraj (version 2) measures gradients at five scales and Fourier power and direction in six bands. A four-layer transformer uses changes in these features and relative lens settings to predict a move from the sharpest position visited. The controller checks nearby positions before stopping (Fig.~1).
-
-\begin{figure}[!ht]
-\centering
-\includegraphics[width=.90\linewidth]{plots/replay.png}
-\caption{Two runs with the same network on volume 1. Initial focus and stigmator offsets were $(-3,-3,+3)$ grid steps. Joint moves allow up to three steps per axis from the best setting and a direct return. Single-axis moves allow one or two steps. Frames include the initial acquisition. Each crop shows the same 372~\texttimes{}~288 pixels of the 388~\texttimes{}~388 frame.}
-\end{figure}
-
-We used all 25,346 starts in 40 volumes acquired on a Hitachi SU7000. Each of five folds assigned 32 volumes to training and eight to evaluation. Training the 648,725-parameter network with AdamW in single precision took 317--349~s per fold on one NVIDIA RTX PRO 6000 Blackwell GPU. Only the evaluator knew the expert setting. A correct stop required an exact match on all three axes.
-\clearpage
-
-\section{Results}
-The joint controller first reached the target on frame four (Fig.~1). It checked three less sharp neighbors and returned on frame eight. The single-axis controller reached the target on frame seven and stopped on frame ten. Checking neighbors costs frames, but the sharpness measure has multiple local maxima in 23 of the 40 volumes.
-
-At ten frames PhysTraj exceeded quadratic search by 55.2 percentage points under the same joint movement rules (Fig.~2). At 25 frames the difference was 1.5 points. Including failures, quadratic search used 18.8 frames on average at this limit and PhysTraj used 11.0.
-
-\begin{figure}[!ht]
-\centering
-\includegraphics[width=.90\linewidth]{plots/budgets.png}
-\caption{Exact stops at two frame limits. Each bar covers 25,346 starts with equal weight per volume. The first two controllers allow joint moves. The remaining three use single-axis moves. The supplied PPO was trained on all volumes. The simulator synthesizes images up to two steps beyond the grid and terminates larger excursions.}
-\end{figure}
-
-The supplied controller trained by proximal policy optimization (PPO)~[2] reached 73.2\% at 25 frames on its training volumes. Our PPO implementation used one CPU thread per fold, one seed per fold and 1,500,160 steps per fit. It reached 54.2\% on the excluded volumes. It used all 25 frames without stopping on 9,498 starts. The two PPO results have different training coverage.
-
-Pooling the joint controller's 21,567 exact stops, 3,162 incorrect stops and 617 exits at 25 frames gives 85.1\% exact stops. This calculation weights larger volumes more heavily.
-
-\section{Discussion}
-The single-axis comparison changes step size, allowed directions and the final return rule together. The quadratic comparison retains the same movement rules. Neither separates the effect of the focus probe from the image features, model or stopping rule.
-
-At 25 frames the five joint-controller fold means ranged from 81.8\% to 95.1\% (standard deviation 4.5 percentage points). The 1.5-point difference from quadratic search is small on this scale. We used the first fold, which scored 95.1\%, to refine the stopping criterion. The remaining four averaged 85.8\%. The split excludes volumes, but specimen identities are unavailable. Performance on new materials and settling time on an instrument remain unmeasured.
-
-\refs
-[1] K. Zhang et al. \href{https://github.com/zzy-kevin/SEM-FASTGym}{SEM-FASTGym}, version 1.0. \href{https://doi.org/10.5281/zenodo.25042491}{doi:10.5281/zenodo.25042491}.
-
-[2] J. Schulman et al. \href{https://arxiv.org/abs/1707.06347}{Proximal Policy Optimization Algorithms}. arXiv 1707.06347 (2017).
-
-\textbf{Reproduction.} Run \texttt{python replay.py} on the 13 included micrographs from volume 1. The CPU replay uses ONNX Runtime. Training settings and per-fold times accompany the code.
-
-\textbf{AI assistance.} GPT-6.3 Astra drafted the report and narration and assisted with code. Inkling v4.2 and Smaug helped edit the text. Chatterbox synthesized the voice.
+{\centering \fontsize{16}{18}\selectfont\bfseries Joint focus and astigmatism correction in ten SEM frames\par}
+{\centering \normalsize Gabe Graves\par}
+{\centering \small Microscopy Hackathon 3, Project 3.25\par}
+\head{Abstract}
+PhysTraj uses a focus probe and a supervised trajectory transformer to correct focus and astigmatism in scanning electron microscopy (SEM). Across 40 SEM-FASTGym regions [1], exact stops within ten frames averaged 76.75\% for joint PhysTraj and 21.55\% for joint quadratic search. At 25 frames the gap narrowed to 1.53 percentage points.\par
+\head{From a focus step to a correction}
+Each tuning scan adds exposure. The beam can damage sensitive specimens and deposit carbon [2]. At fixed settings we count frames as a proxy for exposure. We did not measure dose, damage or throughput.\par
+In the Gaussian model, $a$ is scaled defocus and $b$ and $c$ are transformed stigmator errors. The blur covariance $M^2$ combines an isotropic term $q$ with two directional terms.\par
+{\centering $\displaystyle q=a^2+b^2+c^2,\qquad (M^2)_{11}=q+2ab,\quad (M^2)_{22}=q-2ab,\quad (M^2)_{12}=(M^2)_{21}=2ac.$\par}
+Reversing all three signs leaves this blur unchanged. One image cannot resolve the signs. A known focus step $\Delta a$ changes $2ab$ and $2ac$ by $2b\Delta a$ and $2c\Delta a$, linear in the two stigmator errors. On recorded Hitachi SU7000 images we fit each stigmator error to the change in directional log power between adjacent focus planes in one Fourier band (0.070–0.125 cycles per pixel). Median in-sample $R^2$ for this linear fit was about 0.01 for both stigmators. Texture, noise and sampling also shape the spectrum. We did not isolate their effects.\par
+We paired the probe with a four-layer transformer that compares relative settings and 40 measurements per frame, including gradients at five scales and directional power in six bands. To rank visits, we smooth image $I$ ($\sigma=2$ pixels) and compute 3 $\times$ 3 Sobel gradients. Sharpness $S$ is the log of the weakest directional gradient energy.\par
+{\centering $\displaystyle G=\langle\nabla I\,\nabla I^{\mathsf T}\rangle,\qquad S=\ln\!\left(\max\{\lambda_{\min}(G),10^{-12}\}\right).$\par}
+Each volume is a grid of images recorded at different focus ($Z$) and stigmator ($X$, $Y$) settings on one distinct region. We replayed the same 25,346 starts from ten specimens at each cap. Five folds each used 32 volumes for fitting and eight for testing. Success required stopping exactly at the expert setting, known only to the evaluator. The first image and each move or return cost one frame. Stopping was free. Moves beyond the two-step synthetic margin around each grid cost a frame and ended the trial.\par
+\plot{plots/replay.png}
+{\fontsize{9.7}{11.4}\selectfont \textbf{Figure 1.} Volume 1, fold 0. With identical weights and starting errors of $(-3,-3,+3)$ steps, joint moves reached the expert setting on frame 4. Three checks ($-Z$, $+Z$, $+X$) and a return doubled the frame count. Single-axis moves reached it on frame 7 and stopped on 10. Crops show 372 $\times$ 288 of 388 $\times$ 388 pixels.\par}
+\head{Supervised training}
+PhysTraj learns by DAgger-style supervised trajectory regression without optimizing a reward. Per fold we requested 24,000 simulated paths, then three rounds of 6,000 rollouts from the evolving controller. We labeled prefixes with the correction from the sharpest visit to the expert and refit on all accumulated examples. We combined smooth $L_1$ loss ($\beta=0.5$), its uncertainty-weighted variant, binary cross-entropy for current and best matches and cross-entropy for imitating a single-axis oracle. The weights were 1, 0.5, 2 and 0.5. Generation and fitting took about 5.5 minutes per fold (317–349~s) on one RTX PRO 6000 Blackwell with AdamW, single precision and one seed.\par
+\newpage
+\head{How the controllers move and stop}
+Gym’s 13 actions allow stopping or moving one or two steps on one axis. Joint PhysTraj uses the simulator’s multi-axis interface. Frame 2 probes $+Z$ ($-Z$ if blocked). Each check counts one visited or wall-blocked $\pm1$ axial neighbor of the sharpest visit. With three to five checks, PhysTraj accepts that visit if its match probability is at least 0.92 and each predicted correction is below 0.45 steps in magnitude. After six checks it accepts with one exception. If at least two frames remain and at least two axes show a sharpness drop below a quarter of the opposite drop, it tries an unvisited diagonal toward the smaller drops when available.\par
+Acceptance means stopping there or returning to reassess. PhysTraj reserves the last frame for a return. If still exploring with fewer than four checks, it rounds and clips the prediction to $\pm3$ steps per axis from the sharpest visit and jumps there if unvisited. Otherwise it probes an unvisited $\pm1$ axial neighbor, most uncertain axis first.\par
+Quadratic search probes each axis in turn and needs at least four distinct settings before its first fit. It weights sharper visits more heavily, moves toward the fitted peak and checks neighbors on stalls. Training folds selected a two-step limit per axis, the same sharpness score at ten frames and a three-scale blend at 25.\par
+\head{Results and limits}
+\plot{plots/budgets.png}
+{\fontsize{9.7}{11.4}\selectfont \textbf{Figure 2.} Mean exact-stop rates across 40 equally weighted volumes. Single-axis PhysTraj uses the same weights with different step and return rules. Local proximal policy optimization (PPO) trained for 1,500,160 steps per fold. Organizer PPO trained on all 40 volumes. These comparisons do not isolate the probe’s effect.\par}
+{\centering\small\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}ccccc@{}}\toprule
+Frame cap & Joint, all folds & Search, all folds & Joint, folds 1–4 & Search, folds 1–4\\
+\midrule
+10 & 76.75\% & 21.55\% & 76.39\% & 20.51\%\\
+25 & 87.69\% & 86.16\% & 85.85\% & 84.67\%\\
+\bottomrule\end{tabular*}\par}
+At ten frames, joint PhysTraj led search by 55.21 percentage points (from unrounded rates). The lowest joint fold exceeded the best search fold, 72.83\% versus 25.70\% (fold SDs 2.2 and 2.4 points). Initial probes left few frames for refinement. Search averaged 9.52 frames. Wrong stops accounted for 20,590 of 20,598 pooled failures.\par
+At 25 frames, the 1.53-point gap was smaller than either fold SD (4.5 and 4.2 points). Search led on fold 3, 87.16\% to 81.77\%. Including failures, PhysTraj averaged 10.97 frames versus 18.84 for search. Across starts, PhysTraj made 21,567 exact stops, 3,162 wrong stops and 617 exits beyond the synthetic margin.\par
+Local PPO learned by optimizing reward. On held-out volumes it achieved 1.37\% at ten frames and 54.18\% at 25, with 24,831 and 9,498 trials truncated at the respective caps.\par
+Sharpness had multiple local peaks in 23 volumes. In volume 35 the global peak was one stigmator step off target. Under the 25-frame cap, PhysTraj stopped at that peak 671 times and matched the expert on only 48 of 729 starts.\par
+Fold 0 guided model and stopping choices. All volumes informed the optical analysis and specimens may recur across folds. A live test on new materials should measure settling time and dose per correction.\par
+\head{References and reproduction}
+{\fontsize{9.7}{11.4}\selectfont [1] K. Zhang et al. \href{https://github.com/zzy-kevin/SEM-FASTGym}{SEM-FASTGym v1.0}. \href{https://doi.org/10.5281/zenodo.25042491}{SU7000 images}, \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}, cropped and annotated. [2] R. F. Egerton et al. \href{https://doi.org/10.1016/j.micron.2004.02.003}{Radiation damage in the TEM and SEM}, Micron 35 (2004), 399–409. \href{https://www.nist.gov/publications/active-monitoring-and-control-electron-beam-induced-contamination}{NIST study of contamination}.\par}
+{\fontsize{9.7}{11.4}\selectfont The fold 0 ONNX bundle (2.65 MB, 648,725 parameters) makes zero runtime LLM calls. CPU times sum to 34.0 ms per step (0.7 ms for the network on zero input plus 33.3 ms for descriptors), excluding scans, settling and control overhead. Maximum absolute PyTorch–ONNX difference was below 0.000022. End states matched on 80/80 tests at 25 frames.\par}
+{\fontsize{9.7}{11.4}\selectfont Run \texttt{.venv/bin/python replay.py} and \texttt{.venv/bin/python check\_results.py}. See \texttt{REWARD\_CARD.md} and \texttt{PITFALLS.md}. GPT-6.3 Astra assisted with code, analysis and writing. Inkling v4.2 and Smaug edited. Chatterbox voiced the film.\par}
 \end{document}
