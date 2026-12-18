@@ -2,6 +2,8 @@
 
 **Gabe Graves (Trained Matter)** · Microscopy Hackathon 3 · Challenge 3.25 · SEM-FASTGym
 
+[![Watch the film](demo_325_sem_fastgym_poster.jpg)](demo_325_sem_fastgym.mp4)
+
 [Watch the film](demo_325_sem_fastgym.mp4) · [English captions](demo_325_sem_fastgym.vtt) · [Read the two-page summary](SUMMARY.pdf) · [Technical report](REPORT.md)
 
 PhysTraj-v2 adjusts focus and stigmation in an offline scanning electron microscope simulator. The controller estimates corrections from changes between images and tests nearby settings before stopping.
