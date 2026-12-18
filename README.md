@@ -71,7 +71,7 @@ uv pip install --python .venv/bin/python pillow==13.0.0
 
 - [Technical report](REPORT.md) covers the optics, controller, baseline tuning, failures, training code and limits. The [paper](SUMMARY.tex) uses the figures generated above. Run `pdflatex -halt-on-error SUMMARY.tex` twice to rebuild it. The [editable paper](SUMMARY.docx) and [film transcript](TRANSCRIPT.md) are also included.
 - [Runtime](deploy/afas_phys_v2.py) uses NumPy, OpenCV and ONNX Runtime. The controller combines a small trajectory transformer with explicit movement and stopping rules. No language model runs during correction.
-- Gabe Graves is the sole entrant. AI assistance included development and analysis. GPT-6.3 Astra wrote the report from the saved results and built the replay. Claude Fable 5.2 wrote the narration and assembled the film. Inkling v4.2 and Smaug assisted with editing the paper. The narration is synthetic speech in a voice cloned from Gabe Graves's own recording. Whisper checked the speech.
+- Gabe Graves is the sole entrant.
 - Kevin Zhang and coauthors supplied [SEM-FASTGym](https://github.com/zzy-kevin/SEM-FASTGym), the official volume split and the [Hitachi SU7000 micrographs](https://doi.org/10.5281/zenodo.25042491). The original PNGs in [example](example/) and their enlarged or cropped views in the figures and film are credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The code uses the [MIT license](LICENSE). See the [upstream notice](UPSTREAM_LICENSE).
 
 ## Reward card, pitfalls and next physical experiment

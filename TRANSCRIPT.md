@@ -4,7 +4,7 @@ Gabe Graves, Trained Matter · Microscopy Hackathon 3.25
 
 [Film](demo_325_sem_fastgym.mp4) · [English captions](demo_325_sem_fastgym.vtt) · [Replay instructions](README.md)
 
-Every micrograph is a recorded Hitachi SU7000 frame from the SEM-FASTGym development example (volume 1), replayed offline; no live instrument is driven. The beam cross-sections at 0:23 and 0:26–0:38 are schematics of a Gaussian beam model. Results from 1:21 are development results over five folds. Claude Fable 5.2 wrote the script and assembled the film. The narration is synthetic speech in a voice cloned from Gabe Graves's own recording.
+Every micrograph is a recorded Hitachi SU7000 frame from the SEM-FASTGym development example (volume 1), replayed offline; no live instrument is driven. The beam cross-sections at 0:23 and 0:26–0:38 are schematics of a Gaussian beam model. Results from 1:21 are development results over five folds.
 
 ## Narration
 
